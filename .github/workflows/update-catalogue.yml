@@ -1,0 +1,53 @@
+name: Update audio catalogue
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'catalogue/catalogue.json'
+      - 'catalogue/catalogue.csv'
+      - 'catalogue/review.csv'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auta-catalogue-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the latest main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Generate and publish the metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch --depth=1 origin +refs/heads/main:refs/remotes/origin/main
+            git reset --hard origin/main
+            python3 scripts/build_catalogue.py
+            git add -- catalogue/catalogue.json catalogue/catalogue.csv catalogue/review.csv
+            if git diff --cached --quiet; then
+              echo "Catalogue already current."
+              exit 0
+            fi
+            git commit -m "Refresh audio catalogue"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Main changed or push rejected. Retrying ($attempt/3)."
+            sleep 3
+          done
+          echo "Could not publish catalogue; check repository Actions permissions or branch protection."
+          exit 1
