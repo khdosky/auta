@@ -1,0 +1,21 @@
+{
+  "authorization": "The user confirmed permission to use these HausaLoaded audio files on 2026-12-26. URLs are transcribed from the conversation, not independently playback-tested or downloaded.",
+  "tracks": [
+    {"title":"Kije Dani","year":2021,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2021/06/Auta-Mg-Boy-Kije-Dani.mp3"},
+    {"title":"Soyayya Ce Ta Hadamu","year":2021,"audioUrl":"https://file.hausaloaded.com/uploads/Hausa-Musics/Auta-mg-boy_Soyayya-ce-ta-hadamu_-Hausaloaded_com.mp3"},
+    {"title":"So A Zuciya","year":2021,"reportedAlbum":"Farkon Kauna","audioUrl":"https://hausaloaded.com/wp-content/uploads/2021/10/Auta-mg-boy_so-a-zuciya_farkon-kauna-album-2021.mp3"},
+    {"title":"Mu Yan Arewa Ne","year":2021,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2021/12/Auta-Mg-Boy-Mu-Yan-Arewa-Ne.mp3"},
+    {"title":"Akwai Dalili","year":2022,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2022/02/Auta-mg-Boy-Akwai-Dalili-_-hausaloaded.com_.mp3"},
+    {"title":"Inda Rabbana So Ba Wahala","year":2022,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2022/02/Auta-Mg-Boy-Indarabbana-so-ba-wahala-_-hausaloaded.com_.mp3"},
+    {"title":"Farar Mace ft. Nazifi Asnanic","year":2023,"featuredArtist":"Nazifi Asnanic","audioUrl":"https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Farar_Mace_Ft_Nazifi_Asnanic_Hausaloaded.com_.mp3"},
+    {"title":"Kauna Ce","year":2023,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Kauna_Ce_Hausaloaded.com_.mp3"},
+    {"title":"Kallonki Nake","year":2023,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Kallonki_Nake_Hausaloaded.com_.mp3"},
+    {"title":"Kauna","year":2023,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2023/06/AutaMgBo-Kauna.mp3"},
+    {"title":"Linzami Na","year":2024,"reportedAlbum":"Hanta Da Jini","audioUrl":"https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-Lin-Zamina.mp3"},
+    {"title":"Zahiri Da Badini","year":2023,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2023/12/Auta_Mg_-Zahiri_Da_Badini.mp3"},
+    {"title":"Soyayya Ba Fada Bane","year":2023,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2023/12/Auta_Mg_Boy_Soyayya_Ba_Fada_Bane.mp3"},
+    {"title":"Kudi","year":2024,"audioUrl":"https://hausaloaded.com/wp-content/uploads/2024/12/AutaMgBoy-kudi.mp3"},
+    {"title":"So Sanadi","year":2024,"reportedAlbum":"Hanta Da Jini","audioUrl":"https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-So-Sanadi.mp3"},
+    {"title":"Sa'a Dai","year":2024,"reportedAlbum":"Hanta Da Jini","audioUrl":"https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-Saa-Dai.mp3"}
+  ]
+}

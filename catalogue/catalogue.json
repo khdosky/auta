@@ -1,0 +1,3030 @@
+{
+  "schemaVersion": 1,
+  "artist": "Auta MG Boy",
+  "repository": "khdosky/auta",
+  "branch": "main",
+  "assetRevision": "0fb40f8dc7139bcc34889323ea98c9a29d0dfdef3a1a65f94e5c4b7e1406c610",
+  "fileCount": 46,
+  "trackCount": 62,
+  "repositoryTrackCount": 46,
+  "externalTrackCount": 16,
+  "sourceEntryCount": 62,
+  "totalSizeBytes": 183314358,
+  "collectionCount": 6,
+  "exactDuplicateFileCount": 0,
+  "possibleDuplicateTitleGroupCount": 1,
+  "referenceTitleCount": 49,
+  "referenceTitleMatchCount": 32,
+  "authorizationNote": "The user supplied the repository and confirmed authorization for the listed HausaLoaded recordings. Repository distribution rights are not independently verified. Only publish recordings you have permission to distribute.",
+  "externalAuthorization": "The user confirmed permission to use these HausaLoaded audio files on 2026-12-26. URLs are transcribed from the conversation, not independently playback-tested or downloaded.",
+  "metadataNote": "Repository titles and collections are inferred from filenames and folders. Reported external album, year and featured artist are provisional. Durations and playback availability are unverified.",
+  "collections": [
+    {
+      "id": "singles",
+      "name": "Singles",
+      "kind": "singles",
+      "trackIds": [
+        "git-1a359b572db4f8d50ba421964c4d2d8dd60e68ed",
+        "external-8a4c6e90e9d74feca566e54892d3ecd6a18fe3a34579d2db9a736511df36435b",
+        "git-70d85efa79d206ec53784d2ad4774e25b99e94e4",
+        "git-37e2f6ca3b2fcc038f5793067df2ddce0f4e244c",
+        "git-4c6e6443044108bdc1c9a3092fda2dd1b931a9b5",
+        "git-9637c2bef67017faa2499dbd9b6bc8d191be5ed4",
+        "git-c115f8ee17f6c6186067d6d2c96ca19b79fd5a1b",
+        "git-76789b7981eaf067f292e3ed2886290bee455427",
+        "external-be20db543f460b5b3275303acc678138e1ec5f93f06cb18683b078ef66d2a33b",
+        "git-a0f937a3b6cb8befc6038354655c7f570ae85fe9",
+        "git-ae2e3b1002dc772d6cb9e3557f068d867979526b",
+        "external-52366105b4489f269d5b4d5b1e4c0970a7dd391a8b667ec06070c60c8fddfa90",
+        "git-367213144b7f342cc4112d2b35969b4b146bbd35",
+        "git-8181639adaff341c38e3e73e7347002288a82529",
+        "external-1005d8b9643ffebe15c9294fcde9250de6234bf12c8c016ca18fcb74c4fe284c",
+        "external-7c3e4ad6cde66c642bdea5d9fa516a9a7e5dd9badaff0d35f32775216ecd9a81",
+        "external-04a7fc967bebf747154bc193171c1c5642397b791a2d90ceeff622961f4d14e0",
+        "git-c7633b00fb7595aa577752c930c34acdde4ff291",
+        "git-98ca6c3fa56b385ad1c80da12b685c601f579b62",
+        "external-9925d75e709d8f53079d944ce66c8d1634d129525a35d50f38af7d5528044d29",
+        "external-a1e633c724140460b480085e774263f8581484c19773d61aea58cdd169a4d309",
+        "git-899d0d6ae00e1a9723467f9b750b58d36586cfe0",
+        "git-de865c9f677cc24ad5e756b0081128bb91209f30",
+        "git-53bcafcfe5461982c92c5503380abe08676f4e98",
+        "external-9a7106c3af07de9a008fb6592bc970cdd07f45535afaf06773dddb6a157f0029",
+        "git-88f30211ac3f26db6f68f4592d11a664fc188c3c",
+        "git-70e8d4dd03188e6393d0905c03be59bb48ed65f1",
+        "external-8b4c9a23b2a82bd835359ff1219d4e77e0ba20f8c7485975730b4297529bacbe",
+        "external-7c0beeaa4087db8d88b0ae7f3c72c427766fa803c195fc70091b061f08c45f86",
+        "git-a8ade4e96e53b7eb582a87ee25a826646185844d",
+        "git-bdb32932dfc5fcd3f127e930c4fd349a896e8ab0",
+        "git-bc29096a2961bfb6eeed68329c7a0eb516c79649",
+        "git-8a1a6aa91c4696f71562f8ae33fed2ef043a39f1",
+        "external-2e974358eec58894234aa8be5b1bb459a662e1203ee063ab09fceb9bd9f72900",
+        "git-2cde6eebffdfd58a8effcc8cc51459de9587ddd5"
+      ],
+      "trackCount": 35
+    },
+    {
+      "id": "folder-060e1ef9fa274b20",
+      "name": "Bayana",
+      "kind": "folder",
+      "trackIds": [
+        "git-d03d4bb3897e40b2c67224b23e79cc04e4e1133a",
+        "git-fd7d4d882d739f01fd4b143f82d09e46f1619c58",
+        "git-4f6274d90c3aab6aa8c7ac884c2cef4178df4978",
+        "git-174ca85ac509db88eedf8939feb152deecd18e46",
+        "git-2ef96edac91f3126da7ad8c86b469fba777d2902",
+        "git-e22890d1a07199056564d1a06350b994fd293c79",
+        "git-2075aa21c5a03c03cece89da5d0ad09e6aa0e83b",
+        "git-699112d0bcef8f1e5e3158fbbfb1511c676657ef",
+        "git-8801992104ad5e6dc47465e6a172446f0c5ef49d"
+      ],
+      "trackCount": 9
+    },
+    {
+      "id": "reported-album-c18a7a0685b34532",
+      "name": "Farkon Kauna",
+      "kind": "reported_album",
+      "trackIds": [
+        "external-ea5cfad2889549f2568ef4cc1ab2295c3e90901bcd2efb612cf3c96d3c2cee54"
+      ],
+      "trackCount": 1
+    },
+    {
+      "id": "folder-13a40964a8985737",
+      "name": "Gambiza",
+      "kind": "folder",
+      "trackIds": [
+        "git-31913c38b1bc28929d6f9b76728cc8e4b15d9544",
+        "git-337f9415e9659b3d9bd92a05dacd81d27c892f9e",
+        "git-3e1513e5a91c3a1945fd727ac98570844b3b9e70",
+        "git-a5fc0705904ce731a9a6e958845ebfc087e12288",
+        "git-5cb0e5777d4e233430c98f10363e32ee81a585cf",
+        "git-4558e3e70372ed1034d3058caffbfdd8e5864aab",
+        "git-1f2dc8f6b5aa93158b46a3c741450c14dc279b2c"
+      ],
+      "trackCount": 7
+    },
+    {
+      "id": "reported-album-1a8f12e13eca84aa",
+      "name": "Hanta Da Jini",
+      "kind": "reported_album",
+      "trackIds": [
+        "external-20eef3a4c0445d2aa388afe194a87a5a599b1cf6d7fc08ca294469620310727a",
+        "external-a30533b88788bce6dd636a883c18a7c7e35346b1bca2cf3b3bdc6e8db188a3c6",
+        "external-70c5e7daa18172ff3f4ec869b2b4202703d69005fa09f95e19366832eb84c26d"
+      ],
+      "trackCount": 3
+    },
+    {
+      "id": "folder-3929e6b293bd31d9",
+      "name": "Taurari",
+      "kind": "folder",
+      "trackIds": [
+        "git-dcdb385ebcd9e371952fc028e701c43f3cc10f15",
+        "git-5def1f6ec669b6ff317ffc5adc76ae517cd00840",
+        "git-2ae0f387591cebfc5c4423d2d7ea84ee035c5582",
+        "git-65c093703b3b8dea1ed0543f392f48b72f9e5535",
+        "git-22b16754730ef843a198dcc0b3de1bf2dbb1fb1e",
+        "git-4c45db5386a039a6b26897e4f299ec9aa1762d85",
+        "git-dad1119648a36cef001c70278e0987b7da3f47b6"
+      ],
+      "trackCount": 7
+    }
+  ],
+  "tracks": [
+    {
+      "path": "Taurari-album/Abadan.mp3",
+      "title": "Abadan",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 3269804,
+      "blobSha": "dcdb385ebcd9e371952fc028e701c43f3cc10f15",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Abadan.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-dcdb385ebcd9e371952fc028e701c43f3cc10f15",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-3929e6b293bd31d9"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Auta_Mg_Boy-Abani_Ke.mp3",
+      "title": "Abani Ke",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3206828,
+      "blobSha": "1a359b572db4f8d50ba421964c4d2d8dd60e68ed",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy-Abani_Ke.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-1a359b572db4f8d50ba421964c4d2d8dd60e68ed",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Taurari-album/Abar_Kauna.mp3",
+      "title": "Abar Kauna",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 2555948,
+      "blobSha": "5def1f6ec669b6ff317ffc5adc76ae517cd00840",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Abar_Kauna.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-5def1f6ec669b6ff317ffc5adc76ae517cd00840",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-3929e6b293bd31d9"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "id": "external-8a4c6e90e9d74feca566e54892d3ecd6a18fe3a34579d2db9a736511df36435b",
+      "title": "Akwai Dalili",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2022,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2022/02/Auta-mg-Boy-Akwai-Dalili-_-hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "path": "Auta_Mg_Alkhairi_Na.mp3",
+      "title": "Alkhairi Na",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3258668,
+      "blobSha": "70d85efa79d206ec53784d2ad4774e25b99e94e4",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Alkhairi_Na.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-70d85efa79d206ec53784d2ad4774e25b99e94e4",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "AMARE.mp3",
+      "title": "Amare",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 4581805,
+      "blobSha": "37e2f6ca3b2fcc038f5793067df2ddce0f4e244c",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/AMARE.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-37e2f6ca3b2fcc038f5793067df2ddce0f4e244c",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "auta-mg-aminiya.mp3",
+      "title": "Aminiya",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3002156,
+      "blobSha": "4c6e6443044108bdc1c9a3092fda2dd1b931a9b5",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/auta-mg-aminiya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-4c6e6443044108bdc1c9a3092fda2dd1b931a9b5",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Anbaki ni.mp3",
+      "title": "An Baki Ni",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 2987291,
+      "blobSha": "d03d4bb3897e40b2c67224b23e79cc04e4e1133a",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Anbaki%20ni.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-d03d4bb3897e40b2c67224b23e79cc04e4e1133a",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-060e1ef9fa274b20"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Anyi miniaure.mp3",
+      "title": "Anyi Mini Aure",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3418207,
+      "blobSha": "fd7d4d882d739f01fd4b143f82d09e46f1619c58",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Anyi%20miniaure.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-fd7d4d882d739f01fd4b143f82d09e46f1619c58",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-060e1ef9fa274b20"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Aura.mp3",
+      "title": "Aura",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3882656,
+      "blobSha": "31913c38b1bc28929d6f9b76728cc8e4b15d9544",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Aura.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-31913c38b1bc28929d6f9b76728cc8e4b15d9544",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-13a40964a8985737"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Auta_Mg_Boy___Auta_Waziri_aa_zaura_zauna_da_shirin_ka.mp3",
+      "title": "Auta Waziri AA Zaura Zauna Da Shirin Ka",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 8549910,
+      "blobSha": "9637c2bef67017faa2499dbd9b6bc8d191be5ed4",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy___Auta_Waziri_aa_zaura_zauna_da_shirin_ka.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-9637c2bef67017faa2499dbd9b6bc8d191be5ed4",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Auta_mg-badan-mutuwa-ba.mp3",
+      "title": "Badan Mutuwa Ba",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3239320,
+      "blobSha": "c115f8ee17f6c6186067d6d2c96ca19b79fd5a1b",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_mg-badan-mutuwa-ba.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-c115f8ee17f6c6186067d6d2c96ca19b79fd5a1b",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Taurari-album/Bani_Da_Aiki.mp3",
+      "title": "Bani Da Aiki",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 4065836,
+      "blobSha": "2ae0f387591cebfc5c4423d2d7ea84ee035c5582",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Bani_Da_Aiki.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-2ae0f387591cebfc5c4423d2d7ea84ee035c5582",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-3929e6b293bd31d9"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Bayana.mp3",
+      "title": "Bayana",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 2685942,
+      "blobSha": "4f6274d90c3aab6aa8c7ac884c2cef4178df4978",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Bayana.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-4f6274d90c3aab6aa8c7ac884c2cef4178df4978",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-060e1ef9fa274b20"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Chakwai.mp3",
+      "title": "Chakwai",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3690298,
+      "blobSha": "174ca85ac509db88eedf8939feb152deecd18e46",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Chakwai.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-174ca85ac509db88eedf8939feb152deecd18e46",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-060e1ef9fa274b20"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Deemah_s_Birthday.mp3",
+      "title": "Deemah's Birthday",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 4021292,
+      "blobSha": "76789b7981eaf067f292e3ed2886290bee455427",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Deemah_s_Birthday.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-76789b7981eaf067f292e3ed2886290bee455427",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "id": "external-be20db543f460b5b3275303acc678138e1ec5f93f06cb18683b078ef66d2a33b",
+      "title": "Farar Mace ft. Nazifi Asnanic",
+      "artist": "Auta MG Boy",
+      "featuredArtist": "Nazifi Asnanic",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Farar_Mace_Ft_Nazifi_Asnanic_Hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "path": "Habu.mp3",
+      "title": "Habu",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 4394559,
+      "blobSha": "a0f937a3b6cb8befc6038354655c7f570ae85fe9",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Habu.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-a0f937a3b6cb8befc6038354655c7f570ae85fe9",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "hanya_daya.mp3",
+      "title": "Hanya Daya",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3051657,
+      "blobSha": "ae2e3b1002dc772d6cb9e3557f068d867979526b",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/hanya_daya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-ae2e3b1002dc772d6cb9e3557f068d867979526b",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "id": "external-52366105b4489f269d5b4d5b1e4c0970a7dd391a8b667ec06070c60c8fddfa90",
+      "title": "Inda Rabbana So Ba Wahala",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2022,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2022/02/Auta-Mg-Boy-Indarabbana-so-ba-wahala-_-hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "path": "Auta_Mg_boy_JAGABAN_MATASA.mp3",
+      "title": "Jagaban Matasa",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5083820,
+      "blobSha": "367213144b7f342cc4112d2b35969b4b146bbd35",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_boy_JAGABAN_MATASA.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-367213144b7f342cc4112d2b35969b4b146bbd35",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Auta_Mg_Boy_jagora.mp3",
+      "title": "Jagora",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5561516,
+      "blobSha": "8181639adaff341c38e3e73e7347002288a82529",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_jagora.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-8181639adaff341c38e3e73e7347002288a82529",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Jamilu_Lamido_Oga.mp3",
+      "title": "Jamilu Lamido Oga",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3061576,
+      "blobSha": "337f9415e9659b3d9bd92a05dacd81d27c892f9e",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Jamilu_Lamido_Oga.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-337f9415e9659b3d9bd92a05dacd81d27c892f9e",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-13a40964a8985737"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "id": "external-1005d8b9643ffebe15c9294fcde9250de6234bf12c8c016ca18fcb74c4fe284c",
+      "title": "Kallonki Nake",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Kallonki_Nake_Hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-7c3e4ad6cde66c642bdea5d9fa516a9a7e5dd9badaff0d35f32775216ecd9a81",
+      "title": "Kauna",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/06/AutaMgBo-Kauna.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-04a7fc967bebf747154bc193171c1c5642397b791a2d90ceeff622961f4d14e0",
+      "title": "Kauna Ce",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Kauna_Ce_Hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "path": "Auta_Kauna_Ta_Hadamu.mp3",
+      "title": "Kauna Ta Hadamu",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3304522,
+      "blobSha": "c7633b00fb7595aa577752c930c34acdde4ff291",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Kauna_Ta_Hadamu.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-c7633b00fb7595aa577752c930c34acdde4ff291",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Kece_Ta_Fari.mp3",
+      "title": "Kece Ta Fari",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3326674,
+      "blobSha": "98ca6c3fa56b385ad1c80da12b685c601f579b62",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Kece_Ta_Fari.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-98ca6c3fa56b385ad1c80da12b685c601f579b62",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "id": "external-9925d75e709d8f53079d944ce66c8d1634d129525a35d50f38af7d5528044d29",
+      "title": "Kije Dani",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2021,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2021/06/Auta-Mg-Boy-Kije-Dani.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-a1e633c724140460b480085e774263f8581484c19773d61aea58cdd169a4d309",
+      "title": "Kudi",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2024,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2024/12/AutaMgBoy-kudi.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-20eef3a4c0445d2aa388afe194a87a5a599b1cf6d7fc08ca294469620310727a",
+      "title": "Linzami Na",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Hanta Da Jini",
+      "collectionId": "reported-album-1a8f12e13eca84aa",
+      "collectionIds": [
+        "reported-album-1a8f12e13eca84aa"
+      ],
+      "reportedAlbum": "Hanta Da Jini",
+      "reportedYear": 2024,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-Lin-Zamina.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "path": "Taurari-album/Mai_Asali.mp3",
+      "title": "Mai Asali",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 3479852,
+      "blobSha": "65c093703b3b8dea1ed0543f392f48b72f9e5535",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Mai_Asali.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-65c093703b3b8dea1ed0543f392f48b72f9e5535",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-3929e6b293bd31d9"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Auta_Mg_Boy_Mai_Gidan_Zinare.mp3",
+      "title": "Mai Gidan Zinare",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 9144248,
+      "blobSha": "899d0d6ae00e1a9723467f9b750b58d36586cfe0",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Mai_Gidan_Zinare.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-899d0d6ae00e1a9723467f9b750b58d36586cfe0",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Taurari-album/Makauniya.mp3",
+      "title": "Makauniya",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 2696492,
+      "blobSha": "22b16754730ef843a198dcc0b3de1bf2dbb1fb1e",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Makauniya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-22b16754730ef843a198dcc0b3de1bf2dbb1fb1e",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-3929e6b293bd31d9"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Auta_Mg_Boy_Malamata.mp3",
+      "title": "Malamata",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3365804,
+      "blobSha": "de865c9f677cc24ad5e756b0081128bb91209f30",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Malamata.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-de865c9f677cc24ad5e756b0081128bb91209f30",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Mambilla_tea.mp3",
+      "title": "Mambilla Tea",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 2078745,
+      "blobSha": "3e1513e5a91c3a1945fd727ac98570844b3b9e70",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Mambilla_tea.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-3e1513e5a91c3a1945fd727ac98570844b3b9e70",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-13a40964a8985737"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Manya.mp3",
+      "title": "Manya",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3303365,
+      "blobSha": "a5fc0705904ce731a9a6e958845ebfc087e12288",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Manya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-a5fc0705904ce731a9a6e958845ebfc087e12288",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-13a40964a8985737"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Mar Atussaliha.mp3",
+      "title": "Mar Atussaliha",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3062941,
+      "blobSha": "2ef96edac91f3126da7ad8c86b469fba777d2902",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Mar%20Atussaliha.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-2ef96edac91f3126da7ad8c86b469fba777d2902",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-060e1ef9fa274b20"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Masoya.mp3",
+      "title": "Masoya",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5309612,
+      "blobSha": "53bcafcfe5461982c92c5503380abe08676f4e98",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Masoya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-53bcafcfe5461982c92c5503380abe08676f4e98",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Taurari-album/MELERI___NA_FADA.mp3",
+      "title": "Meleri Na Fada",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 2972972,
+      "blobSha": "4c45db5386a039a6b26897e4f299ec9aa1762d85",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/MELERI___NA_FADA.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-4c45db5386a039a6b26897e4f299ec9aa1762d85",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-3929e6b293bd31d9"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Muna annabi ne.mp3",
+      "title": "Mu Na Annabi Ne",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 4445550,
+      "blobSha": "e22890d1a07199056564d1a06350b994fd293c79",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Muna%20annabi%20ne.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-e22890d1a07199056564d1a06350b994fd293c79",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-060e1ef9fa274b20"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "id": "external-9a7106c3af07de9a008fb6592bc970cdd07f45535afaf06773dddb6a157f0029",
+      "title": "Mu Yan Arewa Ne",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2021,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2021/12/Auta-Mg-Boy-Mu-Yan-Arewa-Ne.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "path": "Auta_Mg_Boy_Ruwan_Dare.mp3",
+      "title": "Ruwan Dare",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3528966,
+      "blobSha": "88f30211ac3f26db6f68f4592d11a664fc188c3c",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Ruwan_Dare.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-88f30211ac3f26db6f68f4592d11a664fc188c3c",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "id": "external-a30533b88788bce6dd636a883c18a7c7e35346b1bca2cf3b3bdc6e8db188a3c6",
+      "title": "Sa'a Dai",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Hanta Da Jini",
+      "collectionId": "reported-album-1a8f12e13eca84aa",
+      "collectionIds": [
+        "reported-album-1a8f12e13eca84aa"
+      ],
+      "reportedAlbum": "Hanta Da Jini",
+      "reportedYear": 2024,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-Saa-Dai.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Saheeba Ta.mp3",
+      "title": "Saheeba Ta",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3086347,
+      "blobSha": "2075aa21c5a03c03cece89da5d0ad09e6aa0e83b",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Saheeba%20Ta.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-2075aa21c5a03c03cece89da5d0ad09e6aa0e83b",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-060e1ef9fa274b20"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Auta_Mg_Boy_Saima_Ranar.mp3",
+      "title": "Saima Ranar",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3069356,
+      "blobSha": "70e8d4dd03188e6393d0905c03be59bb48ed65f1",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Saima_Ranar.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-70e8d4dd03188e6393d0905c03be59bb48ed65f1",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Sau_biyu_ne_uba_sani.mp3",
+      "title": "Sau Biyu Ne Uba Sani",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3145376,
+      "blobSha": "5cb0e5777d4e233430c98f10363e32ee81a585cf",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Sau_biyu_ne_uba_sani.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-5cb0e5777d4e233430c98f10363e32ee81a585cf",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-13a40964a8985737"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Shatima.mp3",
+      "title": "Shatima",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 4454216,
+      "blobSha": "4558e3e70372ed1034d3058caffbfdd8e5864aab",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Shatima.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-4558e3e70372ed1034d3058caffbfdd8e5864aab",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-13a40964a8985737"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "id": "external-ea5cfad2889549f2568ef4cc1ab2295c3e90901bcd2efb612cf3c96d3c2cee54",
+      "title": "So A Zuciya",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Farkon Kauna",
+      "collectionId": "reported-album-c18a7a0685b34532",
+      "collectionIds": [
+        "reported-album-c18a7a0685b34532"
+      ],
+      "reportedAlbum": "Farkon Kauna",
+      "reportedYear": 2021,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2021/10/Auta-mg-boy_so-a-zuciya_farkon-kauna-album-2021.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-70c5e7daa18172ff3f4ec869b2b4202703d69005fa09f95e19366832eb84c26d",
+      "title": "So Sanadi",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Hanta Da Jini",
+      "collectionId": "reported-album-1a8f12e13eca84aa",
+      "collectionIds": [
+        "reported-album-1a8f12e13eca84aa"
+      ],
+      "reportedAlbum": "Hanta Da Jini",
+      "reportedYear": 2024,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-So-Sanadi.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-8b4c9a23b2a82bd835359ff1219d4e77e0ba20f8c7485975730b4297529bacbe",
+      "title": "Soyayya Ba Fada Bane",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/12/Auta_Mg_Boy_Soyayya_Ba_Fada_Bane.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-7c0beeaa4087db8d88b0ae7f3c72c427766fa803c195fc70091b061f08c45f86",
+      "title": "Soyayya Ce Ta Hadamu",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2021,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://file.hausaloaded.com/uploads/Hausa-Musics/Auta-mg-boy_Soyayya-ce-ta-hadamu_-Hausaloaded_com.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Suna.mp3",
+      "title": "Suna",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3120926,
+      "blobSha": "1f2dc8f6b5aa93158b46a3c741450c14dc279b2c",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Suna.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-1f2dc8f6b5aa93158b46a3c741450c14dc279b2c",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-13a40964a8985737"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Taurari-album/Taurari-ft-auta-mg.mp3",
+      "title": "Taurari Ft Auta Mg",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 4334791,
+      "blobSha": "dad1119648a36cef001c70278e0987b7da3f47b6",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Taurari-ft-auta-mg.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-dad1119648a36cef001c70278e0987b7da3f47b6",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-3929e6b293bd31d9"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Auta_mg_Turakin_zamfara.mp3",
+      "title": "Turakin Zamfara",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5528065,
+      "blobSha": "a8ade4e96e53b7eb582a87ee25a826646185844d",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_mg_Turakin_zamfara.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-a8ade4e96e53b7eb582a87ee25a826646185844d",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Ustaziya.mp3",
+      "title": "Ustaziya",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3143608,
+      "blobSha": "699112d0bcef8f1e5e3158fbbfb1511c676657ef",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Ustaziya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-699112d0bcef8f1e5e3158fbbfb1511c676657ef",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-060e1ef9fa274b20"
+      ],
+      "duplicateStatus": "same_title_different_recording_or_source"
+    },
+    {
+      "path": "Auta_Mg_Boy_Ustaziya.mp3",
+      "title": "Ustaziya",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3475628,
+      "blobSha": "bdb32932dfc5fcd3f127e930c4fd349a896e8ab0",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Ustaziya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-bdb32932dfc5fcd3f127e930c4fd349a896e8ab0",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "same_title_different_recording_or_source"
+    },
+    {
+      "path": "Auta-Walin_Ubandoma.mp3",
+      "title": "Walin Ubandoma",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 10292381,
+      "blobSha": "bc29096a2961bfb6eeed68329c7a0eb516c79649",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta-Walin_Ubandoma.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-bc29096a2961bfb6eeed68329c7a0eb516c79649",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Yan_Yobe.mp3",
+      "title": "Yan Yobe",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5338729,
+      "blobSha": "8a1a6aa91c4696f71562f8ae33fed2ef043a39f1",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Yan_Yobe.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-8a1a6aa91c4696f71562f8ae33fed2ef043a39f1",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "id": "external-2e974358eec58894234aa8be5b1bb459a662e1203ee063ab09fceb9bd9f72900",
+      "title": "Zahiri Da Badini",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/12/Auta_Mg_-Zahiri_Da_Badini.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Zomu Zauna.mp3",
+      "title": "Zomu Zauna",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 2802553,
+      "blobSha": "8801992104ad5e6dc47465e6a172446f0c5ef49d",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Zomu%20Zauna.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-8801992104ad5e6dc47465e6a172446f0c5ef49d",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "folder-060e1ef9fa274b20"
+      ],
+      "duplicateStatus": "unique_blob"
+    },
+    {
+      "path": "Zurfin_Ciki.mp3",
+      "title": "Zurfin Ciki",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3933550,
+      "blobSha": "2cde6eebffdfd58a8effcc8cc51459de9587ddd5",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Zurfin_Ciki.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-2cde6eebffdfd58a8effcc8cc51459de9587ddd5",
+      "rightsStatus": "not_independently_verified",
+      "alternatePaths": [],
+      "collectionIds": [
+        "singles"
+      ],
+      "duplicateStatus": "unique_blob"
+    }
+  ],
+  "possibleDuplicateTitleGroups": [
+    {
+      "title": "Ustaziya",
+      "trackIds": [
+        "git-699112d0bcef8f1e5e3158fbbfb1511c676657ef",
+        "git-bdb32932dfc5fcd3f127e930c4fd349a896e8ab0"
+      ],
+      "note": "Same normalized title, distinct repository blobs or sources. May be different versions or retagged files."
+    }
+  ],
+  "files": [
+    {
+      "path": "AMARE.mp3",
+      "title": "Amare",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 4581805,
+      "blobSha": "37e2f6ca3b2fcc038f5793067df2ddce0f4e244c",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/AMARE.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-37e2f6ca3b2fcc038f5793067df2ddce0f4e244c",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "auta-mg-aminiya.mp3",
+      "title": "Aminiya",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3002156,
+      "blobSha": "4c6e6443044108bdc1c9a3092fda2dd1b931a9b5",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/auta-mg-aminiya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-4c6e6443044108bdc1c9a3092fda2dd1b931a9b5",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta-Walin_Ubandoma.mp3",
+      "title": "Walin Ubandoma",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 10292381,
+      "blobSha": "bc29096a2961bfb6eeed68329c7a0eb516c79649",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta-Walin_Ubandoma.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-bc29096a2961bfb6eeed68329c7a0eb516c79649",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Kauna_Ta_Hadamu.mp3",
+      "title": "Kauna Ta Hadamu",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3304522,
+      "blobSha": "c7633b00fb7595aa577752c930c34acdde4ff291",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Kauna_Ta_Hadamu.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-c7633b00fb7595aa577752c930c34acdde4ff291",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_mg-badan-mutuwa-ba.mp3",
+      "title": "Badan Mutuwa Ba",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3239320,
+      "blobSha": "c115f8ee17f6c6186067d6d2c96ca19b79fd5a1b",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_mg-badan-mutuwa-ba.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-c115f8ee17f6c6186067d6d2c96ca19b79fd5a1b",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_Alkhairi_Na.mp3",
+      "title": "Alkhairi Na",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3258668,
+      "blobSha": "70d85efa79d206ec53784d2ad4774e25b99e94e4",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Alkhairi_Na.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-70d85efa79d206ec53784d2ad4774e25b99e94e4",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_Boy-Abani_Ke.mp3",
+      "title": "Abani Ke",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3206828,
+      "blobSha": "1a359b572db4f8d50ba421964c4d2d8dd60e68ed",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy-Abani_Ke.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-1a359b572db4f8d50ba421964c4d2d8dd60e68ed",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_Boy___Auta_Waziri_aa_zaura_zauna_da_shirin_ka.mp3",
+      "title": "Auta Waziri AA Zaura Zauna Da Shirin Ka",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 8549910,
+      "blobSha": "9637c2bef67017faa2499dbd9b6bc8d191be5ed4",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy___Auta_Waziri_aa_zaura_zauna_da_shirin_ka.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-9637c2bef67017faa2499dbd9b6bc8d191be5ed4",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_boy_JAGABAN_MATASA.mp3",
+      "title": "Jagaban Matasa",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5083820,
+      "blobSha": "367213144b7f342cc4112d2b35969b4b146bbd35",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_boy_JAGABAN_MATASA.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-367213144b7f342cc4112d2b35969b4b146bbd35",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_Boy_jagora.mp3",
+      "title": "Jagora",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5561516,
+      "blobSha": "8181639adaff341c38e3e73e7347002288a82529",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_jagora.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-8181639adaff341c38e3e73e7347002288a82529",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_Boy_Mai_Gidan_Zinare.mp3",
+      "title": "Mai Gidan Zinare",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 9144248,
+      "blobSha": "899d0d6ae00e1a9723467f9b750b58d36586cfe0",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Mai_Gidan_Zinare.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-899d0d6ae00e1a9723467f9b750b58d36586cfe0",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_Boy_Malamata.mp3",
+      "title": "Malamata",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3365804,
+      "blobSha": "de865c9f677cc24ad5e756b0081128bb91209f30",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Malamata.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-de865c9f677cc24ad5e756b0081128bb91209f30",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_Boy_Ruwan_Dare.mp3",
+      "title": "Ruwan Dare",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3528966,
+      "blobSha": "88f30211ac3f26db6f68f4592d11a664fc188c3c",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Ruwan_Dare.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-88f30211ac3f26db6f68f4592d11a664fc188c3c",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_Boy_Saima_Ranar.mp3",
+      "title": "Saima Ranar",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3069356,
+      "blobSha": "70e8d4dd03188e6393d0905c03be59bb48ed65f1",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Saima_Ranar.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-70e8d4dd03188e6393d0905c03be59bb48ed65f1",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_Mg_Boy_Ustaziya.mp3",
+      "title": "Ustaziya",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3475628,
+      "blobSha": "bdb32932dfc5fcd3f127e930c4fd349a896e8ab0",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_Mg_Boy_Ustaziya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-bdb32932dfc5fcd3f127e930c4fd349a896e8ab0",
+      "isPrimary": true,
+      "duplicateStatus": "same_title_different_recording_or_source",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Auta_mg_Turakin_zamfara.mp3",
+      "title": "Turakin Zamfara",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5528065,
+      "blobSha": "a8ade4e96e53b7eb582a87ee25a826646185844d",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Auta_mg_Turakin_zamfara.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-a8ade4e96e53b7eb582a87ee25a826646185844d",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Anbaki ni.mp3",
+      "title": "An Baki Ni",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 2987291,
+      "blobSha": "d03d4bb3897e40b2c67224b23e79cc04e4e1133a",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Anbaki%20ni.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-d03d4bb3897e40b2c67224b23e79cc04e4e1133a",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Anyi miniaure.mp3",
+      "title": "Anyi Mini Aure",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3418207,
+      "blobSha": "fd7d4d882d739f01fd4b143f82d09e46f1619c58",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Anyi%20miniaure.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-fd7d4d882d739f01fd4b143f82d09e46f1619c58",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Bayana.mp3",
+      "title": "Bayana",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 2685942,
+      "blobSha": "4f6274d90c3aab6aa8c7ac884c2cef4178df4978",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Bayana.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-4f6274d90c3aab6aa8c7ac884c2cef4178df4978",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Chakwai.mp3",
+      "title": "Chakwai",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3690298,
+      "blobSha": "174ca85ac509db88eedf8939feb152deecd18e46",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Chakwai.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-174ca85ac509db88eedf8939feb152deecd18e46",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Mar Atussaliha.mp3",
+      "title": "Mar Atussaliha",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3062941,
+      "blobSha": "2ef96edac91f3126da7ad8c86b469fba777d2902",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Mar%20Atussaliha.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-2ef96edac91f3126da7ad8c86b469fba777d2902",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Muna annabi ne.mp3",
+      "title": "Mu Na Annabi Ne",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 4445550,
+      "blobSha": "e22890d1a07199056564d1a06350b994fd293c79",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Muna%20annabi%20ne.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-e22890d1a07199056564d1a06350b994fd293c79",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Saheeba Ta.mp3",
+      "title": "Saheeba Ta",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3086347,
+      "blobSha": "2075aa21c5a03c03cece89da5d0ad09e6aa0e83b",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Saheeba%20Ta.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-2075aa21c5a03c03cece89da5d0ad09e6aa0e83b",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Ustaziya.mp3",
+      "title": "Ustaziya",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 3143608,
+      "blobSha": "699112d0bcef8f1e5e3158fbbfb1511c676657ef",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Ustaziya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-699112d0bcef8f1e5e3158fbbfb1511c676657ef",
+      "isPrimary": true,
+      "duplicateStatus": "same_title_different_recording_or_source",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Bayana-album/Auta Mg Boy Zomu Zauna.mp3",
+      "title": "Zomu Zauna",
+      "artist": "Auta MG Boy",
+      "collection": "Bayana",
+      "collectionId": "folder-060e1ef9fa274b20",
+      "sizeBytes": 2802553,
+      "blobSha": "8801992104ad5e6dc47465e6a172446f0c5ef49d",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Bayana-album/Auta%20Mg%20Boy%20Zomu%20Zauna.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-8801992104ad5e6dc47465e6a172446f0c5ef49d",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Deemah_s_Birthday.mp3",
+      "title": "Deemah's Birthday",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 4021292,
+      "blobSha": "76789b7981eaf067f292e3ed2886290bee455427",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Deemah_s_Birthday.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-76789b7981eaf067f292e3ed2886290bee455427",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Aura.mp3",
+      "title": "Aura",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3882656,
+      "blobSha": "31913c38b1bc28929d6f9b76728cc8e4b15d9544",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Aura.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-31913c38b1bc28929d6f9b76728cc8e4b15d9544",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Jamilu_Lamido_Oga.mp3",
+      "title": "Jamilu Lamido Oga",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3061576,
+      "blobSha": "337f9415e9659b3d9bd92a05dacd81d27c892f9e",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Jamilu_Lamido_Oga.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-337f9415e9659b3d9bd92a05dacd81d27c892f9e",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Mambilla_tea.mp3",
+      "title": "Mambilla Tea",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 2078745,
+      "blobSha": "3e1513e5a91c3a1945fd727ac98570844b3b9e70",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Mambilla_tea.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-3e1513e5a91c3a1945fd727ac98570844b3b9e70",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Manya.mp3",
+      "title": "Manya",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3303365,
+      "blobSha": "a5fc0705904ce731a9a6e958845ebfc087e12288",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Manya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-a5fc0705904ce731a9a6e958845ebfc087e12288",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Sau_biyu_ne_uba_sani.mp3",
+      "title": "Sau Biyu Ne Uba Sani",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3145376,
+      "blobSha": "5cb0e5777d4e233430c98f10363e32ee81a585cf",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Sau_biyu_ne_uba_sani.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-5cb0e5777d4e233430c98f10363e32ee81a585cf",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Shatima.mp3",
+      "title": "Shatima",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 4454216,
+      "blobSha": "4558e3e70372ed1034d3058caffbfdd8e5864aab",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Shatima.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-4558e3e70372ed1034d3058caffbfdd8e5864aab",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "gambiza/Auta_Mg_Boy_Suna.mp3",
+      "title": "Suna",
+      "artist": "Auta MG Boy",
+      "collection": "Gambiza",
+      "collectionId": "folder-13a40964a8985737",
+      "sizeBytes": 3120926,
+      "blobSha": "1f2dc8f6b5aa93158b46a3c741450c14dc279b2c",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/gambiza/Auta_Mg_Boy_Suna.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-1f2dc8f6b5aa93158b46a3c741450c14dc279b2c",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Habu.mp3",
+      "title": "Habu",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 4394559,
+      "blobSha": "a0f937a3b6cb8befc6038354655c7f570ae85fe9",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Habu.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-a0f937a3b6cb8befc6038354655c7f570ae85fe9",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "hanya_daya.mp3",
+      "title": "Hanya Daya",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3051657,
+      "blobSha": "ae2e3b1002dc772d6cb9e3557f068d867979526b",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/hanya_daya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-ae2e3b1002dc772d6cb9e3557f068d867979526b",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Kece_Ta_Fari.mp3",
+      "title": "Kece Ta Fari",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3326674,
+      "blobSha": "98ca6c3fa56b385ad1c80da12b685c601f579b62",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Kece_Ta_Fari.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-98ca6c3fa56b385ad1c80da12b685c601f579b62",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Masoya.mp3",
+      "title": "Masoya",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5309612,
+      "blobSha": "53bcafcfe5461982c92c5503380abe08676f4e98",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Masoya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-53bcafcfe5461982c92c5503380abe08676f4e98",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Taurari-album/Abadan.mp3",
+      "title": "Abadan",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 3269804,
+      "blobSha": "dcdb385ebcd9e371952fc028e701c43f3cc10f15",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Abadan.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-dcdb385ebcd9e371952fc028e701c43f3cc10f15",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Taurari-album/Abar_Kauna.mp3",
+      "title": "Abar Kauna",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 2555948,
+      "blobSha": "5def1f6ec669b6ff317ffc5adc76ae517cd00840",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Abar_Kauna.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-5def1f6ec669b6ff317ffc5adc76ae517cd00840",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Taurari-album/Bani_Da_Aiki.mp3",
+      "title": "Bani Da Aiki",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 4065836,
+      "blobSha": "2ae0f387591cebfc5c4423d2d7ea84ee035c5582",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Bani_Da_Aiki.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-2ae0f387591cebfc5c4423d2d7ea84ee035c5582",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Taurari-album/Mai_Asali.mp3",
+      "title": "Mai Asali",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 3479852,
+      "blobSha": "65c093703b3b8dea1ed0543f392f48b72f9e5535",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Mai_Asali.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-65c093703b3b8dea1ed0543f392f48b72f9e5535",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Taurari-album/Makauniya.mp3",
+      "title": "Makauniya",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 2696492,
+      "blobSha": "22b16754730ef843a198dcc0b3de1bf2dbb1fb1e",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Makauniya.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-22b16754730ef843a198dcc0b3de1bf2dbb1fb1e",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Taurari-album/MELERI___NA_FADA.mp3",
+      "title": "Meleri Na Fada",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 2972972,
+      "blobSha": "4c45db5386a039a6b26897e4f299ec9aa1762d85",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/MELERI___NA_FADA.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-4c45db5386a039a6b26897e4f299ec9aa1762d85",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Taurari-album/Taurari-ft-auta-mg.mp3",
+      "title": "Taurari Ft Auta Mg",
+      "artist": "Auta MG Boy",
+      "collection": "Taurari",
+      "collectionId": "folder-3929e6b293bd31d9",
+      "sizeBytes": 4334791,
+      "blobSha": "dad1119648a36cef001c70278e0987b7da3f47b6",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Taurari-album/Taurari-ft-auta-mg.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-dad1119648a36cef001c70278e0987b7da3f47b6",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Yan_Yobe.mp3",
+      "title": "Yan Yobe",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 5338729,
+      "blobSha": "8a1a6aa91c4696f71562f8ae33fed2ef043a39f1",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Yan_Yobe.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-8a1a6aa91c4696f71562f8ae33fed2ef043a39f1",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    },
+    {
+      "path": "Zurfin_Ciki.mp3",
+      "title": "Zurfin Ciki",
+      "artist": "Auta MG Boy",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "sizeBytes": 3933550,
+      "blobSha": "2cde6eebffdfd58a8effcc8cc51459de9587ddd5",
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/auta/main/Zurfin_Ciki.mp3",
+      "durationSeconds": null,
+      "source": "user_repository",
+      "fileStatus": "listed_not_playback_tested",
+      "id": "git-2cde6eebffdfd58a8effcc8cc51459de9587ddd5",
+      "isPrimary": true,
+      "duplicateStatus": "unique_blob",
+      "rightsStatus": "not_independently_verified"
+    }
+  ],
+  "externalSources": [
+    {
+      "id": "external-9925d75e709d8f53079d944ce66c8d1634d129525a35d50f38af7d5528044d29",
+      "title": "Kije Dani",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2021,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2021/06/Auta-Mg-Boy-Kije-Dani.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-7c0beeaa4087db8d88b0ae7f3c72c427766fa803c195fc70091b061f08c45f86",
+      "title": "Soyayya Ce Ta Hadamu",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2021,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://file.hausaloaded.com/uploads/Hausa-Musics/Auta-mg-boy_Soyayya-ce-ta-hadamu_-Hausaloaded_com.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-ea5cfad2889549f2568ef4cc1ab2295c3e90901bcd2efb612cf3c96d3c2cee54",
+      "title": "So A Zuciya",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Farkon Kauna",
+      "collectionId": "reported-album-c18a7a0685b34532",
+      "collectionIds": [
+        "reported-album-c18a7a0685b34532"
+      ],
+      "reportedAlbum": "Farkon Kauna",
+      "reportedYear": 2021,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2021/10/Auta-mg-boy_so-a-zuciya_farkon-kauna-album-2021.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-9a7106c3af07de9a008fb6592bc970cdd07f45535afaf06773dddb6a157f0029",
+      "title": "Mu Yan Arewa Ne",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2021,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2021/12/Auta-Mg-Boy-Mu-Yan-Arewa-Ne.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-8a4c6e90e9d74feca566e54892d3ecd6a18fe3a34579d2db9a736511df36435b",
+      "title": "Akwai Dalili",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2022,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2022/02/Auta-mg-Boy-Akwai-Dalili-_-hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-52366105b4489f269d5b4d5b1e4c0970a7dd391a8b667ec06070c60c8fddfa90",
+      "title": "Inda Rabbana So Ba Wahala",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2022,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2022/02/Auta-Mg-Boy-Indarabbana-so-ba-wahala-_-hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-be20db543f460b5b3275303acc678138e1ec5f93f06cb18683b078ef66d2a33b",
+      "title": "Farar Mace ft. Nazifi Asnanic",
+      "artist": "Auta MG Boy",
+      "featuredArtist": "Nazifi Asnanic",
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Farar_Mace_Ft_Nazifi_Asnanic_Hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-04a7fc967bebf747154bc193171c1c5642397b791a2d90ceeff622961f4d14e0",
+      "title": "Kauna Ce",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Kauna_Ce_Hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-1005d8b9643ffebe15c9294fcde9250de6234bf12c8c016ca18fcb74c4fe284c",
+      "title": "Kallonki Nake",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Kallonki_Nake_Hausaloaded.com_.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-7c3e4ad6cde66c642bdea5d9fa516a9a7e5dd9badaff0d35f32775216ecd9a81",
+      "title": "Kauna",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/06/AutaMgBo-Kauna.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-20eef3a4c0445d2aa388afe194a87a5a599b1cf6d7fc08ca294469620310727a",
+      "title": "Linzami Na",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Hanta Da Jini",
+      "collectionId": "reported-album-1a8f12e13eca84aa",
+      "collectionIds": [
+        "reported-album-1a8f12e13eca84aa"
+      ],
+      "reportedAlbum": "Hanta Da Jini",
+      "reportedYear": 2024,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-Lin-Zamina.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-2e974358eec58894234aa8be5b1bb459a662e1203ee063ab09fceb9bd9f72900",
+      "title": "Zahiri Da Badini",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/12/Auta_Mg_-Zahiri_Da_Badini.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-8b4c9a23b2a82bd835359ff1219d4e77e0ba20f8c7485975730b4297529bacbe",
+      "title": "Soyayya Ba Fada Bane",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2023,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2023/12/Auta_Mg_Boy_Soyayya_Ba_Fada_Bane.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-a1e633c724140460b480085e774263f8581484c19773d61aea58cdd169a4d309",
+      "title": "Kudi",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Singles",
+      "collectionId": "singles",
+      "collectionIds": [
+        "singles"
+      ],
+      "reportedAlbum": null,
+      "reportedYear": 2024,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2024/12/AutaMgBoy-kudi.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-70c5e7daa18172ff3f4ec869b2b4202703d69005fa09f95e19366832eb84c26d",
+      "title": "So Sanadi",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Hanta Da Jini",
+      "collectionId": "reported-album-1a8f12e13eca84aa",
+      "collectionIds": [
+        "reported-album-1a8f12e13eca84aa"
+      ],
+      "reportedAlbum": "Hanta Da Jini",
+      "reportedYear": 2024,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-So-Sanadi.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    },
+    {
+      "id": "external-a30533b88788bce6dd636a883c18a7c7e35346b1bca2cf3b3bdc6e8db188a3c6",
+      "title": "Sa'a Dai",
+      "artist": "Auta MG Boy",
+      "featuredArtist": null,
+      "collection": "Hanta Da Jini",
+      "collectionId": "reported-album-1a8f12e13eca84aa",
+      "collectionIds": [
+        "reported-album-1a8f12e13eca84aa"
+      ],
+      "reportedAlbum": "Hanta Da Jini",
+      "reportedYear": 2024,
+      "path": null,
+      "sizeBytes": null,
+      "blobSha": null,
+      "durationSeconds": null,
+      "audioUrl": "https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-Saa-Dai.mp3",
+      "source": "hausaloaded",
+      "rightsStatus": "user_confirmed",
+      "fileStatus": "url_not_playback_tested",
+      "duplicateStatus": "uncompared_external_recording",
+      "alternatePaths": [],
+      "isPrimary": true
+    }
+  ],
+  "referenceReview": [
+    {
+      "title": "Ba Damuwa",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Dake",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Daram",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Hanta Da Jini",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Kauna Ta Hadamu",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-c7633b00fb7595aa577752c930c34acdde4ff291"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Linzami Na",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-20eef3a4c0445d2aa388afe194a87a5a599b1cf6d7fc08ca294469620310727a"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-Lin-Zamina.mp3"
+    },
+    {
+      "title": "Mai Zafi Na",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Nagode",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Rai Da Buri",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Roko",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Sa'a Dai",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-a30533b88788bce6dd636a883c18a7c7e35346b1bca2cf3b3bdc6e8db188a3c6"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-Saa-Dai.mp3"
+    },
+    {
+      "title": "Safiyya",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "So Sanadi",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-70c5e7daa18172ff3f4ec869b2b4202703d69005fa09f95e19366832eb84c26d"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2024/07/Auta-MG-Boy-So-Sanadi.mp3"
+    },
+    {
+      "title": "Yau Ko Gobe",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Zahiri Da Badini",
+      "reportedAlbum": "Hanta Da Jini",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-2e974358eec58894234aa8be5b1bb459a662e1203ee063ab09fceb9bd9f72900"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2023/12/Auta_Mg_-Zahiri_Da_Badini.mp3"
+    },
+    {
+      "title": "Ba Laifina Bane",
+      "reportedAlbum": null,
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Kije Dani",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-9925d75e709d8f53079d944ce66c8d1634d129525a35d50f38af7d5528044d29"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2021/06/Auta-Mg-Boy-Kije-Dani.mp3"
+    },
+    {
+      "title": "Soyayya Ce Ta Hadamu",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-7c0beeaa4087db8d88b0ae7f3c72c427766fa803c195fc70091b061f08c45f86"
+      ],
+      "externalAudioUrl": "https://file.hausaloaded.com/uploads/Hausa-Musics/Auta-mg-boy_Soyayya-ce-ta-hadamu_-Hausaloaded_com.mp3"
+    },
+    {
+      "title": "So A Zuciya",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-ea5cfad2889549f2568ef4cc1ab2295c3e90901bcd2efb612cf3c96d3c2cee54"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2021/10/Auta-mg-boy_so-a-zuciya_farkon-kauna-album-2021.mp3"
+    },
+    {
+      "title": "Mu Yan Arewa Ne",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-9a7106c3af07de9a008fb6592bc970cdd07f45535afaf06773dddb6a157f0029"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2021/12/Auta-Mg-Boy-Mu-Yan-Arewa-Ne.mp3"
+    },
+    {
+      "title": "Akwai Dalili",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-8a4c6e90e9d74feca566e54892d3ecd6a18fe3a34579d2db9a736511df36435b"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2022/02/Auta-mg-Boy-Akwai-Dalili-_-hausaloaded.com_.mp3"
+    },
+    {
+      "title": "Inda Rabbana So Ba Wahala",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-52366105b4489f269d5b4d5b1e4c0970a7dd391a8b667ec06070c60c8fddfa90"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2022/02/Auta-Mg-Boy-Indarabbana-so-ba-wahala-_-hausaloaded.com_.mp3"
+    },
+    {
+      "title": "Saima Ranar",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-70e8d4dd03188e6393d0905c03be59bb48ed65f1"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Kallonki Nake",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-1005d8b9643ffebe15c9294fcde9250de6234bf12c8c016ca18fcb74c4fe284c"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Kallonki_Nake_Hausaloaded.com_.mp3"
+    },
+    {
+      "title": "Kauna Ce",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-04a7fc967bebf747154bc193171c1c5642397b791a2d90ceeff622961f4d14e0"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Kauna_Ce_Hausaloaded.com_.mp3"
+    },
+    {
+      "title": "Kauna",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-7c3e4ad6cde66c642bdea5d9fa516a9a7e5dd9badaff0d35f32775216ecd9a81"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2023/06/AutaMgBo-Kauna.mp3"
+    },
+    {
+      "title": "Soyayya Ba Fada Bane",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-8b4c9a23b2a82bd835359ff1219d4e77e0ba20f8c7485975730b4297529bacbe"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2023/12/Auta_Mg_Boy_Soyayya_Ba_Fada_Bane.mp3"
+    },
+    {
+      "title": "Kudi",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-a1e633c724140460b480085e774263f8581484c19773d61aea58cdd169a4d309"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2024/12/AutaMgBoy-kudi.mp3"
+    },
+    {
+      "title": "Tabarakallah",
+      "reportedAlbum": null,
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Lokaci Na",
+      "reportedAlbum": null,
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Farar Mace ft. Nazifi Asnanic",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "external-be20db543f460b5b3275303acc678138e1ec5f93f06cb18683b078ef66d2a33b"
+      ],
+      "externalAudioUrl": "https://hausaloaded.com/wp-content/uploads/2023/02/Auta_Mg_Boy_-_Farar_Mace_Ft_Nazifi_Asnanic_Hausaloaded.com_.mp3"
+    },
+    {
+      "title": "Garin So",
+      "reportedAlbum": null,
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Habu",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-a0f937a3b6cb8befc6038354655c7f570ae85fe9"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Aminiya",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-4c6e6443044108bdc1c9a3092fda2dd1b931a9b5"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Jagora",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-8181639adaff341c38e3e73e7347002288a82529"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Masoya",
+      "reportedAlbum": null,
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-53bcafcfe5461982c92c5503380abe08676f4e98"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Kece Dai",
+      "reportedAlbum": null,
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Mu Na Annabi Ne",
+      "reportedAlbum": "Bayana",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-e22890d1a07199056564d1a06350b994fd293c79"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Mar-Atussaliha",
+      "reportedAlbum": "Bayana",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-2ef96edac91f3126da7ad8c86b469fba777d2902"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Anyi Mini Aure",
+      "reportedAlbum": "Bayana",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-fd7d4d882d739f01fd4b143f82d09e46f1619c58"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Saheebah Ta",
+      "reportedAlbum": "Bayana",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-2075aa21c5a03c03cece89da5d0ad09e6aa0e83b"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Bayana",
+      "reportedAlbum": "Bayana",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-4f6274d90c3aab6aa8c7ac884c2cef4178df4978"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Zomu Zauna",
+      "reportedAlbum": "Bayana",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-8801992104ad5e6dc47465e6a172446f0c5ef49d"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Ustaziya",
+      "reportedAlbum": "Bayana",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-699112d0bcef8f1e5e3158fbbfb1511c676657ef",
+        "git-bdb32932dfc5fcd3f127e930c4fd349a896e8ab0"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Chakwai",
+      "reportedAlbum": "Bayana",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-174ca85ac509db88eedf8939feb152deecd18e46"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "An Baki Ni",
+      "reportedAlbum": "Bayana",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-d03d4bb3897e40b2c67224b23e79cc04e4e1133a"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Hajiya Maimuna",
+      "reportedAlbum": "Uban Doma",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Walin Ubandoman",
+      "reportedAlbum": "Uban Doma",
+      "status": "title_match",
+      "matchedTrackIds": [
+        "git-bc29096a2961bfb6eeed68329c7a0eb516c79649"
+      ],
+      "externalAudioUrl": null
+    },
+    {
+      "title": "Oga Ayuba Jubo Karshen Magana",
+      "reportedAlbum": "Uban Doma",
+      "status": "no_title_match_needs_review",
+      "matchedTrackIds": [],
+      "externalAudioUrl": null
+    }
+  ],
+  "referenceNote": "Song-title leads from the preceding conversation, not a verified discography. An unmatched title is a review lead, not proof of a missing recording. The user separately confirmed authorization for the listed HausaLoaded links; remaining external title-only leads require review."
+}
