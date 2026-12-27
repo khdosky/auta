@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "catalogueRefreshHours": 6,
+  "offlineValidityDays": 15,
+  "announcementsEnabled": true,
+  "deviceNotificationsEnabled": true,
+  "catalogueUrl": "https://raw.githubusercontent.com/khdosky/auta/main/catalogue/catalogue.json",
+  "adConfig": {
+    "adsEnabled": true,
+    "appId": "ca-app-pub-5096224919078346~5353257114",
+    "bannerAdUnitId": "ca-app-pub-5096224919078346/3053029851",
+    "interstitialAdUnitId": "ca-app-pub-5096224919078346/3282249669",
+    "rewardedAdUnitId": "ca-app-pub-5096224919078346/9656086329",
+    "appOpenAdUnitId": "ca-app-pub-5096224919078346/9539702100",
+    "rewardedInterstitialAdUnitId": "ca-app-pub-5096224919078346/9360572850",
+    "nativeAdUnitId": "ca-app-pub-5096224919078346/7928071684",
+    "appOpenDaysInterval": 3,
+    "interstitialPageOrPlayCount": 7,
+    "rewardedDaysInterval": 2,
+    "nativeListInterval": 10,
+    "rewardedInterstitialMinutesInterval": 5
+  }
+}
