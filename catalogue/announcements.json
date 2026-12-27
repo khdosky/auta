@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "announcements": [
+    {
+      "id": "catalogue-welcome-v1",
+      "title": "Welcome to Auta MG Boy Music Library",
+      "message": "New songs and collections appear automatically without requiring app updates.",
+      "publishedAt": "2026-12-26T08:00:00Z",
+      "expiresAt": null,
+      "enabled": true,
+      "showInInbox": true,
+      "notifyDevice": true
+    }
+  ]
+}
