@@ -4,6 +4,7 @@
   "offlineValidityDays": 15,
   "announcementsEnabled": true,
   "deviceNotificationsEnabled": true,
+  "useTestAds": true
   "catalogueUrl": "https://raw.githubusercontent.com/khdosky/auta/main/catalogue/catalogue.json",
   "adConfig": {
     "adsEnabled": true,
